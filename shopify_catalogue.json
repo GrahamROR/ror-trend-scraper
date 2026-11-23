@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-16T14:04:18.589331+00:00",
+  "synced_at": "2026-11-23T16:35:08.257673+00:00",
   "collections": [
     {
       "title": "Accessories",
@@ -160,6 +160,11 @@
       "title": "Father's Day Gifts",
       "handle": "fathers-day-gifts",
       "url": "rockonruby.co.uk/collections/fathers-day-gifts"
+    },
+    {
+      "title": "Gift Boxes",
+      "handle": "gift-boxes",
+      "url": "rockonruby.co.uk/collections/gift-boxes"
     },
     {
       "title": "Gift Vouchers",
@@ -390,6 +395,11 @@
       "title": "Sale Clothing",
       "handle": "sale-tops",
       "url": "rockonruby.co.uk/collections/sale-tops"
+    },
+    {
+      "title": "Scarves",
+      "handle": "scarves",
+      "url": "rockonruby.co.uk/collections/scarves"
     },
     {
       "title": "Seeing Red",
@@ -2163,6 +2173,7 @@
       "url": "rockonruby.co.uk/products/fair-isle-style-wham-christmas-sweatshirt",
       "product_type": "Sweatshirt",
       "tags": [
+        "bestseller",
         "Christmas",
         "Christmas Jumpers",
         "Christmas Tops",
@@ -3027,7 +3038,6 @@
       "url": "rockonruby.co.uk/products/naughty-nice-christmas-jumper",
       "product_type": "Sweatshirt",
       "tags": [
-        "bestseller",
         "Christmas",
         "Christmas Jumpers",
         "Christmas Tops",
@@ -3079,7 +3089,6 @@
         "Mama Merch",
         "Personalised",
         "Personalised Sweatshirts",
-        "Slogan Sweatshirts",
         "Sweatshirts",
         "Valentine\u2019s Day"
       ],
@@ -3211,7 +3220,6 @@
       "url": "rockonruby.co.uk/products/only-here-for-the-pigs-in-blankets-christmas-sweatshirt",
       "product_type": "Sweatshirt",
       "tags": [
-        "bestseller",
         "Christmas",
         "Christmas Jumpers",
         "Christmas Tops",
@@ -3793,22 +3801,6 @@
       "price": 36.0
     },
     {
-      "title": "Personalised Handwriting Boxer Shorts",
-      "handle": "personalised-handwriting-underpants",
-      "url": "rockonruby.co.uk/products/personalised-handwriting-underpants",
-      "product_type": "Boxer Shorts",
-      "tags": [
-        "Clothing",
-        "Embroidered",
-        "Gifts For Him",
-        "Handwriting",
-        "intent:gift",
-        "Personalised",
-        "Valentine\u2019s Day"
-      ],
-      "price": 24.0
-    },
-    {
       "title": "Personalised Handwriting Cap",
       "handle": "personalised-handwriting-cap",
       "url": "rockonruby.co.uk/products/personalised-handwriting-cap",
@@ -3917,6 +3909,7 @@
       "url": "rockonruby.co.uk/products/personalised-handwriting-sweatshirt",
       "product_type": "Sweatshirt",
       "tags": [
+        "bestseller",
         "Clothing",
         "Embroidered",
         "Gifting",
@@ -4078,7 +4071,6 @@
       "product_type": "Make Up Bag",
       "tags": [
         "Accessories",
-        "bestseller",
         "DTF",
         "Make Up Bags",
         "Personalised",
@@ -4346,6 +4338,7 @@
       "product_type": "Make Up Bag",
       "tags": [
         "Accessories",
+        "bestseller",
         "DTF",
         "Gifts For Her",
         "Gifts Under \u00a315",
@@ -4435,7 +4428,6 @@
       "url": "rockonruby.co.uk/products/custom-only-here-for-the-christmas-sweatshirt",
       "product_type": "Sweatshirt",
       "tags": [
-        "bestseller",
         "Christmas",
         "Christmas Jumpers",
         "Christmas Tops",
@@ -4779,7 +4771,6 @@
       "product_type": "Make Up Bag",
       "tags": [
         "Accessories",
-        "bestseller",
         "DTF",
         "Make Up Bags",
         "Personalised",
@@ -5302,16 +5293,6 @@
       "price": 36.0
     },
     {
-      "title": "ROR Mystery Bag",
-      "handle": "20-mystery-bag",
-      "url": "rockonruby.co.uk/products/20-mystery-bag",
-      "product_type": "Mystery Bag",
-      "tags": [
-        "Offers"
-      ],
-      "price": 20.0
-    },
-    {
       "title": "Running on Coffee and Sarcasm T-Shirt",
       "handle": "running-on-coffee-and-sarcasm-t-shirt",
       "url": "rockonruby.co.uk/products/running-on-coffee-and-sarcasm-t-shirt",
@@ -5692,17 +5673,6 @@
       "price": 36.0
     },
     {
-      "title": "The ULTIMATE Mystery Bag",
-      "handle": "the-ultimate-mystery-bag",
-      "url": "rockonruby.co.uk/products/the-ultimate-mystery-bag",
-      "product_type": "Sweatshirt",
-      "tags": [
-        "DTF",
-        "Offers"
-      ],
-      "price": 30.0
-    },
-    {
       "title": "Tinsel Tits Slogan Varsity Christmas Jumper",
       "handle": "tinsel-tits-slogan-varsity-christmas-jumper",
       "url": "rockonruby.co.uk/products/tinsel-tits-slogan-varsity-christmas-jumper",
@@ -5863,7 +5833,6 @@
       "product_type": "Cap",
       "tags": [
         "Accessories",
-        "bestseller",
         "Caps",
         "Custom Slogan",
         "Embroidered",
@@ -5979,89 +5948,95 @@
     {
       "title": "Personalised Year Sweatshirt",
       "handle": "",
-      "orders": 142,
-      "revenue": 5233.8
+      "orders": 150,
+      "revenue": 5534.63
     },
     {
       "title": "Meats & Cheeses Christmas Sweatshirt",
       "handle": "",
-      "orders": 105,
-      "revenue": 3780.77
+      "orders": 127,
+      "revenue": 4572.77
     },
     {
       "title": "Fair Isle Style Wham! Christmas Sweatshirt",
       "handle": "",
-      "orders": 43,
-      "revenue": 1548.81
+      "orders": 49,
+      "revenue": 1764.81
+    },
+    {
+      "title": "Vintage Style Denim Unisex Personalised Slogan Cap",
+      "handle": "",
+      "orders": 37,
+      "revenue": 1344.0
     },
     {
       "title": "Personalised Varsity Year Leopard Print Tote Bag",
       "handle": "",
-      "orders": 45,
-      "revenue": 1222.0
+      "orders": 38,
+      "revenue": 1040.0
     },
     {
-      "title": "Personalised Initial Leopard Print Cross Body Bag",
+      "title": "Embroidered Unisex Personalised Slogan Cap",
       "handle": "",
-      "orders": 33,
-      "revenue": 924.0
+      "orders": 25,
+      "revenue": 880.91
     },
     {
-      "title": "Happy Hour Slogan Sweatshirt",
+      "title": "Only Here for the Pigs in Blankets Christmas Sweatshirt",
       "handle": "",
-      "orders": 24,
+      "orders": 23,
       "revenue": 864.0
     },
     {
       "title": "Rock On Ruby Branded Tote Bag",
       "handle": "",
-      "orders": 52,
-      "revenue": 832.38
+      "orders": 53,
+      "revenue": 848.38
     },
     {
-      "title": "Vintage Style Denim Unisex Personalised Slogan Cap",
+      "title": "Personalised Initial Leopard Print Cross Body Bag",
       "handle": "",
-      "orders": 34,
-      "revenue": 816.0
-    },
-    {
-      "title": "Custard Cream Connoisseur Sweatshirt",
-      "handle": "",
-      "orders": 18,
-      "revenue": 684.0
-    },
-    {
-      "title": "Personalised Initial Leopard print Tote Bag",
-      "handle": "",
-      "orders": 25,
-      "revenue": 650.0
-    },
-    {
-      "title": "Only Here for the Pigs in Blankets Christmas Sweatshirt",
-      "handle": "",
-      "orders": 17,
-      "revenue": 648.0
-    },
-    {
-      "title": "Personalised Slogan Sweatshirt",
-      "handle": "",
-      "orders": 17,
-      "revenue": 646.0
+      "orders": 30,
+      "revenue": 840.0
     },
     {
       "title": "I'd Rather be Reading Sweatshirt",
       "handle": "",
-      "orders": 16,
-      "revenue": 608.0
+      "orders": 22,
+      "revenue": 836.0
+    },
+    {
+      "title": "Personalised Slogan Sweatshirt",
+      "handle": "",
+      "orders": 22,
+      "revenue": 836.0
+    },
+    {
+      "title": "Custard Cream Connoisseur Sweatshirt",
+      "handle": "",
+      "orders": 22,
+      "revenue": 836.0
+    },
+    {
+      "title": "Naughty Nice Sleeve Christmas Jumper",
+      "handle": "",
+      "orders": 23,
+      "revenue": 828.0
     },
     {
       "title": "Rock On Ruby 1/4 Zip Fleece",
       "handle": "",
-      "orders": 13,
-      "revenue": 585.0
+      "orders": 14,
+      "revenue": 630.0
     },
     {
-      "title": "Naughty Nice Sleeve Christmas Jumper",
+      "title": "Personalised Initial Leopard print Tote Bag",
+      "handle": "",
+      "orders": 23,
+      "revenue": 598.0
+    },
+    {
+      "title": "Happy Hour Slogan Sweatshirt",
       "handle": "",
       "orders": 15,
       "revenue": 540.0
@@ -6073,28 +6048,22 @@
       "revenue": 532.0
     },
     {
-      "title": "Embroidered Unisex Personalised Slogan Cap",
-      "handle": "",
-      "orders": 20,
-      "revenue": 506.91
-    },
-    {
       "title": "Drinking Spritz Christmas Sweatshirt",
       "handle": "",
       "orders": 14,
       "revenue": 504.0
     },
     {
-      "title": "Personalised 'Only Here For...' Cap",
-      "handle": "",
-      "orders": 16,
-      "revenue": 456.0
-    },
-    {
       "title": "Personalised Varsity Year Leopard print Makeup Bag",
       "handle": "",
-      "orders": 22,
-      "revenue": 432.0
+      "orders": 21,
+      "revenue": 414.0
+    },
+    {
+      "title": "Personalised 'Only Here For...' Cap",
+      "handle": "",
+      "orders": 14,
+      "revenue": 408.0
     }
   ]
 }
